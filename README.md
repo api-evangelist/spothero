@@ -1,4 +1,4 @@
-# SpotHero (spothero)
+# SpotHero
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,92 +66,179 @@
 
 SpotHero is the leading digital parking marketplace in North America, offering a flexible parking API and developer toolkit that connects vehicles, drivers, and mobility apps with the largest network of off-street parking facilities. The platform enables navigation apps, rideshare services, connected cars, and enterprise fleets to seamlessly book and manage parking reservations. SpotHero was acquired by Uber in 2026 to power parking reservation experiences within the Uber app.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/spothero/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/spothero/refs/heads/main/apis.yml)
+**Areas:** Parking · Mobility · Transportation · Navigation · Reservations
 
-## Scope
+## SpotHero on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for SpotHero is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/spothero/](https://apis.io/providers/spothero/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (6)
 
-- Parking
-- Mobility
-- Transportation
-- Navigation
-- Reservations
+- [SpotHero SpotNow API](https://apis.io/apis/spothero/spotnow-api/) — SpotNow is SpotHero's server and API built in Kotlin for real-time parking availability and instant booking functionality, exposed via the HeroLab platform.
+- [SpotHero Availability API](https://apis.io/apis/spothero/spothero-availability-api/) — Check real-time parking availability
+- [SpotHero Facilities API](https://apis.io/apis/spothero/spothero-facilities-api/) — Retrieve facility details, amenities, pricing, and directions
+- [SpotHero Rates API](https://apis.io/apis/spothero/spothero-rates-api/) — Retrieve pricing and rate information
+- [SpotHero Reservations API](https://apis.io/apis/spothero/spothero-reservations-api/) — Create, manage, and cancel parking reservations
+- [SpotHero Search API](https://apis.io/apis/spothero/spothero-search-api/) — Search for available parking locations and facilities
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-02-06
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### MCP servers (1)
 
-### SpotHero Parking API
+Model Context Protocol servers that expose the API to agents.
 
-The SpotHero Parking API provides programmatic access to the largest network of off-street parking facilities in North America. Partners can search for available parking spots, check real-time availability, create and manage reservations, and access facility details including pricing, amenities, and directions. The API supports navigation apps, mobility platforms, connected car dashboards, event ticketing systems, and enterprise fleet management solutions. SpotHero covers 400+ cities with 8,000+ parking locations and has facilitated 100M+ parking reservations.
+- [spothero](https://apis.io/servers/spothero/spothero/)
 
-- **Human URL:** [https://spothero.com/developers](https://spothero.com/developers)
-- **Base URL:** `https://api.spothero.com/v2`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Parking
-- Reservations
-- Availability
-- Mobility
-- Navigation
+- [Spothero Agentic Access](https://apis.io/agentic-access/spothero/spothero-agentic-access/)
 
-#### Properties
+#### JSON Schema (2)
 
-- [Documentation](https://spothero.com/developers)
-- [Developer  Portal](https://api.spothero.com/v2/docs)
-- [Getting Started](https://spothero.com/developers)
-- [OpenAPI](openapi/spothero-parking-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/spothero-parking.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/spothero-parking.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+The data models the API reads and writes.
 
-### SpotHero SpotNow API
+- [SpotHero Facility](https://apis.io/schemas/spothero/spothero-facility/)
+- [SpotHero Reservation](https://apis.io/schemas/spothero/spothero-reservation/)
 
-SpotNow is SpotHero's server and API built in Kotlin for real-time parking availability and instant booking functionality, exposed via the HeroLab platform.
+#### JSON Structure (2)
 
-- **Human URL:** [https://github.com/spothero/herolab-spotnow](https://github.com/spothero/herolab-spotnow)
-- **Base URL:** `https://api.spothero.com`
+Data models expressed in JSON Structure.
 
-#### Tags
+- [Spothero Facility Structure](https://apis.io/json-structure/spothero/spothero-facility-structure/)
+- [Spothero Reservation Structure](https://apis.io/json-structure/spothero/spothero-reservation-structure/)
 
-- Parking
-- Real-Time
-- Availability
-- Kotlin
+#### JSON-LD (1)
 
-#### Properties
+Linked-data contexts for the provider's vocabulary.
 
-- [Repository](https://github.com/spothero/herolab-spotnow)
-- [Postman Collection](collections/spothero-parking.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/spothero-parking.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Spothero Context](https://apis.io/jsonld/spothero/spothero-context/)
 
-## Common Properties
+#### Vocabulary (1)
 
-- [LinkedIn](https://www.linkedin.com/company/spothero)
-- [Documentation](https://spothero.com/developers)
-- [Developer  Portal](https://api.spothero.com/v2/docs)
-- [Terms of Service](https://spothero.com/terms)
-- [Privacy Policy](https://spothero.com/privacy)
+The provider's domain terms, defined.
+
+- [SpotHero Parking Vocabulary](https://apis.io/vocabularies/spothero/spothero-vocabulary/)
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [Spothero Create Reservation Example](https://apis.io/examples/spothero/spothero-create-reservation-example/)
+- [Spothero Search Parking Example](https://apis.io/examples/spothero/spothero-search-parking-example/)
+
+#### Collections (11)
+
+Postman and Open Collection request collections.
+
+- [SpotHero Parking Availability API](https://apis.io/collections/spothero/open-spothero-availability-api/)
+- [SpotHero Parking Availability Facilities API](https://apis.io/collections/spothero/open-spothero-facilities-api/)
+- [SpotHero Parking API](https://apis.io/collections/spothero/open-spothero-parking/)
+- [SpotHero Parking Availability Rates API](https://apis.io/collections/spothero/open-spothero-rates-api/)
+- [SpotHero Parking Availability Reservations API](https://apis.io/collections/spothero/open-spothero-reservations-api/)
+- [SpotHero Parking Availability Search API](https://apis.io/collections/spothero/open-spothero-search-api/)
+- [SpotHero Parking Availability API](https://apis.io/collections/spothero/postman-spothero-availability-api/)
+- [SpotHero Parking Availability Facilities API](https://apis.io/collections/spothero/postman-spothero-facilities-api/)
+- [SpotHero Parking Availability Rates API](https://apis.io/collections/spothero/postman-spothero-rates-api/)
+- [SpotHero Parking Availability Reservations API](https://apis.io/collections/spothero/postman-spothero-reservations-api/)
+- [SpotHero Parking Availability Search API](https://apis.io/collections/spothero/postman-spothero-search-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [SpotHero — jsonschema rules](https://apis.io/rules/spothero/spothero-jsonschema-spectral-rules/)
+- [SpotHero API Rules](https://apis.io/rules/spothero/spothero-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Spothero Authentication](https://apis.io/security/spothero/spothero-authentication/)
+- [Spothero Domain Security](https://apis.io/security/spothero/spothero-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Spothero Plans Pricing](https://apis.io/plans/spothero/spothero-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Spothero Rate Limits](https://apis.io/rate-limits/spothero/spothero-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Spothero Finops](https://apis.io/finops/spothero/spothero-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://spothero.com)
-- [Contact](mailto:partner.support@spothero.com)
-- [JSON Schema](json-schema/spothero-reservation-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/spothero-facility-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/spothero-reservation-structure.json)
-- [JSON Structure](json-structure/spothero-facility-structure.json)
-- [JSON-LD](json-ld/spothero-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Spectral Rules](rules/spothero-rules.yml)
-- [Capabilities](capabilities/parking-mobility.yaml)
-- [Vocabulary](vocabulary/spothero-vocabulary.yml)
+- [Documentation](https://spothero.com/developers)
+- [Blog](https://blog.spothero.com/feed/)
+- [Terms of service](https://spothero.com/terms)
+- [Privacy policy](https://spothero.com/privacy)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 32.1** — thin · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 68.3 |
+| Contract quality | 56.7 |
+| Contract governance | 27.3 |
+| Operational transparency | 13.2 |
+| Developer ergonomics | 25.0 |
+| Access clarity | 7.9 |
+
+**Agent readiness 37.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | verified |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/spothero/](https://apis.io/providers/spothero/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SpotHero: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/spothero/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
