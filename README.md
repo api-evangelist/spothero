@@ -95,21 +95,26 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Spothero Agentic Access](https://apis.io/agentic-access/spothero/spothero-agentic-access/)
+- [SpotHero Agentic Access](https://apis.io/agentic-access/spothero/spothero-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
+- [Availability](https://apis.io/schemas/spothero/spothero-availability/)
 - [SpotHero Facility](https://apis.io/schemas/spothero/spothero-facility/)
+- [RateList](https://apis.io/schemas/spothero/spothero-rate-list/)
 - [SpotHero Reservation](https://apis.io/schemas/spothero/spothero-reservation/)
+- [ReservationList](https://apis.io/schemas/spothero/spothero-reservation-list/)
+- [ReservationRequest](https://apis.io/schemas/spothero/spothero-reservation-request/)
+- [SearchResults](https://apis.io/schemas/spothero/spothero-search-results/)
 
 #### JSON Structure (2)
 
 Data models expressed in JSON Structure.
 
-- [Spothero Facility Structure](https://apis.io/json-structure/spothero/spothero-facility-structure/)
-- [Spothero Reservation Structure](https://apis.io/json-structure/spothero/spothero-reservation-structure/)
+- [SpotHero Facility Structure](https://apis.io/json-structure/spothero/spothero-facility-structure/)
+- [SpotHero Reservation Structure](https://apis.io/json-structure/spothero/spothero-reservation-structure/)
 
 #### JSON-LD (1)
 
@@ -127,8 +132,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Spothero Create Reservation Example](https://apis.io/examples/spothero/spothero-create-reservation-example/)
-- [Spothero Search Parking Example](https://apis.io/examples/spothero/spothero-search-parking-example/)
+- [SpotHero Create Reservation Example](https://apis.io/examples/spothero/spothero-create-reservation-example/)
+- [SpotHero Search Parking Example](https://apis.io/examples/spothero/spothero-search-parking-example/)
 
 #### Collections (11)
 
@@ -146,6 +151,16 @@ Postman and Open Collection request collections.
 - [SpotHero Parking Availability Reservations API](https://apis.io/collections/spothero/postman-spothero-reservations-api/)
 - [SpotHero Parking Availability Search API](https://apis.io/collections/spothero/postman-spothero-search-api/)
 
+#### Overlays (5)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [SpotHero Availability Api Phrasing Overlay](https://apis.io/overlays/spothero/spothero-availability-api-phrasing-overlay/)
+- [SpotHero Facilities Api Phrasing Overlay](https://apis.io/overlays/spothero/spothero-facilities-api-phrasing-overlay/)
+- [SpotHero Rates Api Phrasing Overlay](https://apis.io/overlays/spothero/spothero-rates-api-phrasing-overlay/)
+- [SpotHero Reservations Api Phrasing Overlay](https://apis.io/overlays/spothero/spothero-reservations-api-phrasing-overlay/)
+- [SpotHero Search Api Phrasing Overlay](https://apis.io/overlays/spothero/spothero-search-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -157,51 +172,50 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Spothero Authentication](https://apis.io/security/spothero/spothero-authentication/)
-- [Spothero Domain Security](https://apis.io/security/spothero/spothero-domain-security/)
+- [SpotHero Authentication](https://apis.io/security/spothero/spothero-authentication/)
+- [SpotHero Domain Security](https://apis.io/security/spothero/spothero-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Spothero Plans Pricing](https://apis.io/plans/spothero/spothero-plans-pricing/)
+- [SpotHero Plans Pricing](https://apis.io/plans/spothero/spothero-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Spothero Rate Limits](https://apis.io/rate-limits/spothero/spothero-rate-limits/)
+- [SpotHero Rate Limits](https://apis.io/rate-limits/spothero/spothero-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Spothero Finops](https://apis.io/finops/spothero/spothero-finops/)
+- [SpotHero Finops](https://apis.io/finops/spothero/spothero-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://spothero.com)
-- [Documentation](https://spothero.com/developers)
+- [Getting started](https://api.spothero.com/v2/docs/api/overview)
 - [Blog](https://blog.spothero.com/feed/)
-- [Terms of service](https://spothero.com/terms)
-- [Privacy policy](https://spothero.com/privacy)
+- [GitHub](https://github.com/spothero)
 
 ## API Evangelist rating
 
-**Kin Score 32.1** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 32.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 56.7 |
+| Contract quality | 64.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 37.6** — agent-ready
+**Agent readiness 42.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -212,7 +226,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -226,8 +240,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/spothero/](https://apis.io/providers/spothero/).
 
