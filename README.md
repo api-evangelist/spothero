@@ -200,6 +200,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://spothero.com)
 - [Getting started](https://api.spothero.com/v2/docs/api/overview)
 - [Blog](https://blog.spothero.com/feed/)
+- [Terms of service](https://spothero.com/terms-of-use)
 - [GitHub](https://github.com/spothero)
 
 ## API Evangelist rating
